@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Error</title>
+<style>
+body {
+  background: black;
+  color: red;
+  font-family: monospace;
+  text-align: center;
+  margin-top: 40%;
+  animation: flash 0.2s infinite;
+}
+
+@keyframes flash {
+  0% { background: black; }
+  50% { background: darkred; }
+  100% { background: black; }
+}
+</style>
+</head>
+<body>
+<h1>⚠ SYSTEM FAILURE ⚠</h1>
+<p>Fatal Error Code: 0x0000DEAD</p>
+
+<script>
+setTimeout(() => {
+  document.body.innerHTML = "<h1>Just kidding 😈</h1>";
+  document.body.style.animation = "none";
+  document.body.style.background = "black";
+  document.body.style.color = "lime";
+}, 5000);
+</script>
+</body>
+</html>
